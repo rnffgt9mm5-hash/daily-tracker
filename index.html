@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Daily Tracker</title>
+  <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b6e78">
+</head>
+<body>
+  <h1>My Daily Tracker</h1>
+  <p id="clock"></p>
+
+    <form id="activity-form">
+    <label for="title">Activity</label>
+    <input id="title" type="text" placeholder="e.g. Gym" required>
+
+    <label for="time">Time</label>
+    <input id="time" type="time" required>
+
+    <button type="submit">Add activity</button>
+  </form>
+
+  <div class="tools">
+    <button id="notify-btn" type="button">Turn on notifications</button>
+    <button id="export-btn" type="button">Add to my calendar</button>
+  </div>
+
+  <h2>Today</h2>
+  <ul id="list"></ul>
+
+  <div id="alert-box" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
